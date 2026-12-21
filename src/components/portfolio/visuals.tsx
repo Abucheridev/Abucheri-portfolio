@@ -1,14 +1,19 @@
 import { ArrowUpRight, BookOpen, Headphones, Play, Sparkles } from 'lucide-react';
 
 export function OrbitArtwork() {
-  return <div className="orbit-art" aria-hidden="true">
+  return <div className="orbit-art future-interface" aria-hidden="true">
     <div className="art-grid" />
-    <div className="orbital orbital-one" /><div className="orbital orbital-two" />
-    <div className="orbit-core"><div className="core-inner" /><span className="core-cross">✳</span></div>
-    <div className="orbit-label label-code"><span className="code-brackets">&lt;/&gt;</span><span>Ideas into<br /><strong>real things.</strong></span></div>
-    <div className="orbit-label label-stack"><span className="tiny-dot" /> FULL-STACK MINDSET</div>
-    <span className="art-star star-one">✳</span><span className="art-star star-two">+</span>
-    <span className="orbit-caption">CREATIVITY MEETS LOGIC</span>
+    <div className="tech-stars" />
+    <div className="tech-frame tech-frame-one" /><div className="tech-frame tech-frame-two" />
+    <div className="tech-orbit tech-orbit-one"><i /><i /><i /></div>
+    <div className="tech-orbit tech-orbit-two"><i /><i /></div>
+    <div className="tech-core"><div className="tech-core-inner"><span>&lt;/&gt;</span><small>BUILD / DEPLOY / EVOLVE</small></div></div>
+    <div className="tech-scanline" />
+    <div className="tech-hud hud-top"><span className="hud-dot" /> SYSTEM ONLINE <b>● LIVE</b></div>
+    <div className="tech-hud hud-left"><small>STACK / 001</small><strong>FULL-STACK<br/>DEVELOPER</strong><span>FRONTEND · BACKEND · CLOUD</span></div>
+    <div className="tech-hud hud-right"><small>PROCESS</small><strong>IDEA<span> → </span>PRODUCT</strong><div className="hud-bars">{[18,30,23,42,28,48,34,54,40,62,46,70].map((h,i)=><i key={i} style={{height:h}} />)}</div></div>
+    <div className="tech-coordinate">LAT 00°00' / LOGIC 100%</div>
+    <div className="tech-crosshair">+</div>
   </div>;
 }
 
