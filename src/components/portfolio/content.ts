@@ -1,5 +1,5 @@
 // EDIT CONTACT DETAILS HERE. Empty values intentionally never create active links.
-export const contact = { email: 'abucheriamateshe@gmail.com', github: 'https://github.com/Abucheridev', whatsapp: 'https://wa.me/254759602441', whatsappNumber: '0759 602 441', linkedin: '' };
+export const contact = { email: 'abucheriamateshe@gmail.com', github: 'https://github.com/Abucheridev', whatsapp: 'https://wa.me/message/PMP32I6MIWXZO1', whatsappNumber: '0759 602 441', linkedin: '' };
 
 export const projects = [
   {
