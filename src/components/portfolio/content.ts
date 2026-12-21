@@ -8,7 +8,7 @@ export const projects = [
     detail: 'A Kenyan CBC-aligned learning platform for Grades 6–9, bringing curriculum learning resources, practice questions, quizzes, student and teacher accounts, classroom workflows and learning progress into one experience. The platform is being developed with web and Android delivery, subscription access and teacher-led learning support.',
     stack: ['React', 'TypeScript / JavaScript', 'Supabase / PostgreSQL', 'Vercel', 'PWA / Android'],
     focus: ['CBC-aligned learning resources, notes & practice questions', 'Student and teacher accounts, quizzes & classroom workflows', 'Learning progress, subscription access, web & Android delivery'],
-    url: '', // Add a verified project URL when ready.
+    url: 'https://github.com/Abucheridev/Darasani-cbc-learning',
   },
   {
     id: 'psalmist', name: 'The Daily Psalmist', category: 'Digital Publishing Platform', motif: 'coral', status: 'Project / evolving',
@@ -16,15 +16,7 @@ export const projects = [
     detail: 'A digital publication project focused on publishing stories and multimedia, with reader accounts, comments and publishing workflows. The responsive/PWA direction and deployment are being explored; the rebuild is not presented as fully launched.',
     stack: ['Web technologies', 'Supabase', 'PWA'],
     focus: ['Stories & multimedia publishing', 'Reader accounts & comments', 'Publishing workflows & deployment exploration'],
-    url: '',
-  },
-  {
-    id: 'lyrical', name: 'LYRICAL', category: 'Media & Offline Entertainment', motif: 'violet', status: 'Concept / in development',
-    description: 'Your media, your library, your little escape — even when you’re offline.',
-    detail: 'An Android-first and web app concept focused on media downloads, library management and lightweight offline games. LYRICAL is a concept in development, not a launched product.',
-    stack: ['Android-first', 'Web app', 'Offline experiences'],
-    focus: ['Media downloads & library management', 'Lightweight offline games', 'Android-first & web experiences'],
-    url: '',
+    url: 'https://github.com/Abucheridev/the-daily-psalmist',
   },
 ] as const;
 
