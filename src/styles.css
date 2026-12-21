@@ -790,3 +790,21 @@ body {
   .section,.hero { break-inside:avoid; }
   .project-card,.skill-card,.contact-panel { print-color-adjust:exact;-webkit-print-color-adjust:exact; }
 }
+
+
+/* Developer journal and project enquiry additions */
+.insight-card { display:flex; flex-direction:column; align-items:flex-start; }
+.insight-read-button { display:inline-flex; align-items:center; gap:9px; margin-top:22px; padding:10px 0; border:0; border-top:1px solid var(--border); background:transparent; color:var(--primary); font-size:11px; font-weight:650; }
+.insight-read-button:hover { color:var(--foreground); }
+.insight-dialog { max-width:min(720px,calc(100vw - 32px)); max-height:85vh; overflow-y:auto; background:var(--card); border:1px solid var(--border); color:var(--foreground); }
+.article-body { display:grid; gap:16px; margin-top:22px; }
+.article-body p { color:var(--muted-foreground); font-size:14px; line-height:1.9; }
+.article-byline { display:block; margin-top:24px; padding-top:16px; border-top:1px solid var(--border); color:var(--primary); font-size:9px; letter-spacing:1.4px; }
+.form-privacy-note { color:var(--muted-foreground); font-size:10px; line-height:1.65; }
+.inquiry-form select { width:100%; min-height:44px; padding:10px 12px; border:1px solid var(--border); border-radius:5px; background:var(--background); color:var(--foreground); font:inherit; font-size:12px; }
+.inquiry-form input:focus,.inquiry-form textarea:focus,.inquiry-form select:focus { outline:2px solid var(--primary); outline-offset:2px; }
+@media (max-width:640px) {
+  .insight-dialog { padding:22px 18px; }
+  .article-body p { font-size:13px; }
+  .form-row { grid-template-columns:1fr; }
+}
