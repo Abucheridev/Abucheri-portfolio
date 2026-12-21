@@ -7,9 +7,9 @@ A futuristic personal technology hub built with React, TypeScript, TanStack Star
 - **Interactive portfolio:** Responsive cyber-tech visual system, motion effects, accessible navigation and project details.
 - **Project command centre:** Darasani Enterprise and The Daily Psalmist case-study summaries with direct source-repository links. These links point to code repositories, not live product demos.
 - **Developer dashboard:** Public GitHub profile metrics and recently updated public repositories, fetched from GitHub's public API.
-- **Services and enquiries:** Service descriptions and a project enquiry form that prepares an email in the visitor's mail application. The site does not store enquiry submissions.
+- **Services and enquiries:** Structured project enquiry form with project type, indicative budget, timeline and preferred conversation channel. It prepares an email in the visitor's mail application; it does not book appointments or store enquiry submissions.
 - **Portfolio assistant:** Assistant interface with a verified local knowledge preview. Configure a secure server-side AI endpoint before describing it as a generative AI service.
-- **Insights and Lab:** Editorial placeholders and clearly labelled areas of exploration; draft cards are not published articles or completed products.
+- **Developer journal:** Three complete engineering articles with an accessible in-page reading experience; future articles can be added to the journal content.
 - **Owner workspace foundation:** /admin is a non-sensitive setup screen only. It is not private until Cloudflare Access is configured to protect the route.
 - **Professional profile:** Browser print-to-PDF option, SEO metadata and reduced-motion support.
 
@@ -34,7 +34,7 @@ npm run build
 
 - `VITE_PORTFOLIO_ASSISTANT_ENDPOINT`: Optional HTTPS endpoint for the portfolio assistant. The endpoint must validate input, rate-limit requests, and keep all AI provider credentials server-side. Never put a Gemini/OpenAI API key in a VITE_ variable or browser code.
 - `VITE_CF_WEB_ANALYTICS_TOKEN`: Optional Cloudflare Web Analytics token. Create the site in Cloudflare Web Analytics, then add the token as a public build variable. Analytics remains inactive until configured.
-- No backend contact form is configured. The enquiry form opens the visitor's email application and does not transmit or store data on the site.
+- No backend contact or booking service is configured. The enquiry form opens the visitor's email application and does not transmit or store data on the site. Meeting times are agreed directly by email.
 
 ## Owner workspace security
 
