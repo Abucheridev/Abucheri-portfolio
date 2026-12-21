@@ -120,11 +120,27 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+function CloudflareAnalytics() {
+  useEffect(() => {
+    const token = import.meta.env.VITE_CF_WEB_ANALYTICS_TOKEN as string | undefined;
+    if (!token || document.querySelector('[data-portfolio-analytics]')) return;
+    const script = document.createElement('script');
+    script.defer = true;
+    script.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    script.setAttribute('data-cf-beacon', JSON.stringify({ token }));
+    script.dataset.portfolioAnalytics = 'true';
+    document.head.appendChild(script);
+    return () => { script.remove(); };
+  }, []);
+  return null;
+}
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
   return (
     <QueryClientProvider client={queryClient}>
+      <CloudflareAnalytics />
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Outlet />
     </QueryClientProvider>
