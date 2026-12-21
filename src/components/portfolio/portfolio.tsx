@@ -42,6 +42,28 @@ function ContactItem({ label, value, displayValue, icon: Icon, kind }: { label: 
 }
 
 export function Portfolio() {
+  useEffect(() => {
+    const targets = document.querySelectorAll<HTMLElement>('.section, .craft-strip, .contact-panel, .project-card, .skill-card');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+    document.body.classList.add('motion-ready');
+    targets.forEach((target) => {
+      target.classList.add('reveal-on-scroll');
+      observer.observe(target);
+    });
+    return () => {
+      observer.disconnect();
+      document.body.classList.remove('motion-ready');
+    };
+  }, []);
+
   return <><a className="skip-link" href="#main">Skip to content</a><Navigation /><main id="main">
     <section className="hero page-wrap" id="home"><div className="hero-copy"><div className="status-chip"><span />Building with purpose</div><p className="hero-intro">HELLO, I’M ABUCHERI AMATESHE <span>↗</span></p><h1>I turn ideas into<br /><span className="headline-accent">digital</span><br /><span className="headline-last">experiences<span className="headline-dot">.</span></span></h1><p className="hero-description">I build thoughtful web applications and digital products — from intuitive interfaces to reliable backend systems.</p><div className="hero-actions"><a className="button button-primary" href="#work">Explore my work <ArrowUpRight size={19} /></a><a className="button button-outline" href="#contact">Let’s connect <ArrowRight size={18} /></a></div><div className="hero-footnote"><span className="mini-line" />Full-Stack Developer <span className="footnote-dot">·</span> Thoughtful by design</div></div><OrbitArtwork /><a className="scroll-cue" href="#work"><ArrowDown size={15} /> SCROLL TO EXPLORE</a><span className="hero-side-note">DESIGNED WITH INTENTION. BUILT WITH CARE.</span></section>
     <div className="craft-strip"><div className="page-wrap"><span>Ideas with intention.</span><span className="strip-star">✳</span><span>Interfaces with feeling.</span><span className="strip-star">✳</span><span>Systems that make sense.</span><span className="strip-star">✳</span><span>Always evolving.</span></div></div>
