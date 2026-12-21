@@ -18,6 +18,13 @@ export const projects = [
     focus: ['Stories & multimedia publishing', 'Reader accounts & comments', 'Publishing workflows & deployment exploration'],
     url: 'https://github.com/Abucheridev/the-daily-psalmist',
   },
+  {
+    id: 'lyrical', name: 'LYRICAL', category: 'Media & Entertainment App', motif: 'violet', status: 'Concept / early-stage project',
+    description: 'An Android-first media and entertainment experience exploring downloads, offline access and casual games.',
+    detail: 'LYRICAL is an early-stage product concept for a media downloader and entertainment app, with an Android-first experience and a complementary web direction. The planned experience includes a managed download queue, a dedicated downloads library and lightweight offline games. It is presented as a concept in development, not as a completed or publicly released product.',
+    stack: ['Android-first product design', 'Web application', 'Download queue & media library', 'Offline-first experiences'],
+    focus: ['Media download queue with retry and completion handling', 'Dedicated downloads library with user-controlled file management', 'Lightweight offline games and entertainment features'],
+  },
 ] as const;
 
 export const skillGroups = [
