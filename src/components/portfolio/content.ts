@@ -3,12 +3,20 @@ export const contact = { email: 'abucheriamateshe@gmail.com', github: 'https://g
 
 export const projects = [
   {
-    id: 'darasani-enterprise', name: 'Darasani Enterprise', category: 'CBC Learning & School Platform', motif: 'lime', status: 'Product in development',
-    description: 'A connected digital learning platform built to support Kenyan learners, teachers and schools.',
-    detail: 'A Kenyan CBC-aligned learning platform for Grades 6–9, bringing curriculum learning resources, practice questions, quizzes, student and teacher accounts, classroom workflows and learning progress into one experience. The platform is being developed with web and Android delivery, subscription access and teacher-led learning support.',
+    id: 'darasani-cbc', name: 'Darasani CBC', category: 'CBC Learning Platform', motif: 'cyan', status: 'Product in development',
+    description: 'A CBC learning companion for individual learners, families and learning institutions in Kenya.',
+    detail: 'A Kenyan CBC-aligned learning platform serving both individual learners and institutions. Its learning-focused experience brings curriculum resources, lesson notes, practice questions, quizzes, student accounts, teacher support, AI-assisted learning and parent-sponsored access together. The current learning platform is focused on Grades 6–9, with web and Android delivery planned.',
     stack: ['React', 'TypeScript / JavaScript', 'Supabase / PostgreSQL', 'Vercel', 'PWA / Android'],
-    focus: ['CBC-aligned learning resources, notes & practice questions', 'Student and teacher accounts, quizzes & classroom workflows', 'Learning progress, subscription access, web & Android delivery'],
+    focus: ['CBC learning resources, lesson notes and practice questions', 'Student learning, quizzes, teacher support and AI tutoring', 'Individual and parent-sponsored access alongside institution use'],
     url: 'https://github.com/Abucheridev/Darasani-cbc-learning',
+  },
+  {
+    id: 'darasani-enterprise', name: 'Darasani Enterprise', category: 'School Management & Learning Platform', motif: 'lime', status: 'Product in development',
+    description: 'An institution-only platform for schools managing teaching, learners and school operations.',
+    detail: 'A separate school-focused product for institutions serving Grades 4–12. It is designed around school administration, learner and teacher management, classes, teaching workflows, assessments, attendance, academic reports, parent engagement and institutional billing. Its model is school-based rather than individual learner subscriptions.',
+    stack: ['Next.js', 'TypeScript', 'Neon PostgreSQL', 'Drizzle ORM', 'Tailwind CSS'],
+    focus: ['School, staff, learner and class administration', 'Teaching, assessments, attendance and academic reporting', 'Parent engagement and institution-level subscriptions'],
+    url: 'https://github.com/Abucheridev/Darasani-Enterprise',
   },
   {
     id: 'psalmist', name: 'The Daily Psalmist', category: 'Digital Publishing Platform', motif: 'coral', status: 'Project / evolving',
