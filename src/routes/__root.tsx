@@ -81,10 +81,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Abucheri Amateshe — Full-Stack Developer" },
-      { name: "description", content: "Thoughtful web applications and digital products by Abucheri Amateshe, Full-Stack Developer." },
+      { title: "Abucheri by Lyryk Technologies — Full-Stack Developer & Digital Products" },
+      { name: "description", content: "Abucheri by Lyryk Technologies — thoughtful web applications, AI-powered solutions and digital products by full-stack developer Abucheri Amateshe." },
       { name: "author", content: "Abucheri Amateshe" },
-      { property: "og:title", content: "Abucheri Amateshe — Full-Stack Developer" },
+      { property: "og:title", content: "Abucheri by Lyryk Technologies — Full-Stack Developer & Digital Products" },
       { property: "og:description", content: "Thoughtful web applications and digital products by Abucheri Amateshe, Full-Stack Developer." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
