@@ -37,11 +37,6 @@ function ProjectCard({ project, index }: { project: typeof projects[number]; ind
   </article>;
 }
 
-function ContactItem({ label, value, displayValue, icon: Icon, kind }: { label: string; value: string; displayValue?: string; icon: typeof Mail; kind: 'email' | 'social' }) {
-  const body = <><span className="contact-icon"><Icon size={20} /></span><span><strong>{label}</strong><small>{value ? (displayValue ?? value) : 'Link to be added'}</small></span>{value ? <ArrowUpRight size={20} /> : <span className="contact-soon">NOT ADDED YET</span>}</>;
-  return value ? <a className="contact-item" href={kind === 'email' ? `mailto:${value}` : value} {...(kind === 'social' ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{body}</a> : <div className="contact-item">{body}</div>;
-}
-
 type GithubData = { public_repos: number; followers: number; following: number; html_url: string; name?: string | null };
 type RepoData = { name: string; html_url: string; description: string | null; language: string | null; updated_at: string; stargazers_count: number };
 
