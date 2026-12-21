@@ -22,6 +22,8 @@ npm run dev
 
 ## Build and verify
 
+The lint task checks code-quality rules. Formatting can be applied with `bun run format` when intentionally reformatting the repository.
+
 ```bash
 npm run lint
 npm test
