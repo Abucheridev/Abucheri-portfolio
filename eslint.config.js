@@ -37,4 +37,10 @@ export default tseslint.config(
     },
   },
   eslintPluginPrettier,
+  {
+    rules: {
+      // Formatting is handled separately; keep lint focused on code-quality issues.
+      "prettier/prettier": "off",
+    },
+  },
 );
