@@ -3,11 +3,11 @@ export const contact = { email: 'abucheriamateshe@gmail.com', github: 'https://g
 
 export const projects = [
   {
-    id: 'darasani', name: 'Darasani', category: 'CBC Learning Platform', motif: 'lime', status: 'Concept / product',
-    description: 'Bringing learning, practice and possibility together for the next generation.',
-    detail: 'A Kenyan CBC-focused learning platform concept/product for Grades 6–9, bringing learning resources, practice questions, quizzes and student/teacher workflows together.',
+    id: 'darasani-enterprise', name: 'Darasani Enterprise', category: 'CBC Learning & School Platform', motif: 'lime', status: 'Product in development',
+    description: 'A connected digital learning platform built to support Kenyan learners, teachers and schools.',
+    detail: 'A Kenyan CBC-aligned learning platform for Grades 6–9, bringing curriculum learning resources, practice questions, quizzes, student and teacher accounts, classroom workflows and learning progress into one experience. The platform is being developed with web and Android delivery, subscription access and teacher-led learning support.',
     stack: ['React', 'TypeScript / JavaScript', 'Supabase / PostgreSQL', 'Vercel', 'PWA / Android'],
-    focus: ['Learning resources & practice questions', 'Quizzes & student/teacher workflows', 'Web, PWA & Android delivery'],
+    focus: ['CBC-aligned learning resources, notes & practice questions', 'Student and teacher accounts, quizzes & classroom workflows', 'Learning progress, subscription access, web & Android delivery'],
     url: '', // Add a verified project URL when ready.
   },
   {
