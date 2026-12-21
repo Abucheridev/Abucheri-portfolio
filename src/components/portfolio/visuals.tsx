@@ -13,7 +13,7 @@ export function OrbitArtwork() {
 }
 
 export function ProjectArtwork({ id }: { id: string }) {
-  if (id === 'darasani') return <div className="project-art darasani-art" aria-hidden="true">
+  if (id === 'darasani-enterprise') return <div className="project-art darasani-art" aria-hidden="true">
     <span className="art-corner">LEARN. PRACTICE. GROW.</span>
     <div className="learning-window"><div className="window-bar"><span /><span /><span /></div><div className="learning-content"><span className="mini-eyebrow">A LITTLE CURIOSITY GOES A LONG WAY</span><strong>A brighter way<br />to learn<span>✳</span></strong><div className="learning-bottom"><span><BookOpen size={14} /> Explore your world</span><ArrowUpRight size={20} /></div></div></div>
     <div className="floating-book"><BookOpen size={29} strokeWidth={1.6} /></div><span className="learning-star">✳</span>
